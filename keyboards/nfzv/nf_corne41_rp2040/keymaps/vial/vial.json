@@ -1,9 +1,16 @@
 {
-    "name": "NF_CORNE41_RP2040",
+    "name": "Corne v4",
     "vendorId": "0x4653",
     "productId": "0x0004",
     "matrix": {"rows": 8, "cols": 7},
     "lighting": "vialrgb",
+    "customKeycodes": [
+        {
+            "name": "Jiggler Toggle",
+            "title": "Toggle mouse jiggler functionality",
+            "shortName": "JIGGLER_TOG"
+        }
+    ],
     "layouts": {
         "labels": [
             ["Left EX1",  "Key", "Encoder", "None"],
@@ -34,8 +41,5 @@
             [{"r": -30, "rx": 11.1,            "y": -5.05, "x":  0.4, "h": 1.5}, "7,5"],
             [{"r": -15, "rx": 12,   "ry": 9.1, "y": -4.85, "x": -0.5}, "7,4"]
         ]
-      },
-    "customKeycodes": [
-      { "name": "JIG_TOG", "title": "Mouse Jiggler Toggle" }
-    ]
+    }
 }
